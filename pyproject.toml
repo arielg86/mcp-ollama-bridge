@@ -1,0 +1,9 @@
+[project]
+name = "mcp-ollama-bridge"
+version = "0.1.0"
+description = "Zero-dependency Python MCP stdio server for local Ollama inference."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
